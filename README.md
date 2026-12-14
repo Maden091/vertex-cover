@@ -1,2 +1,12 @@
 # vertex-cover
-make.fun bounty entry by Mission Control
+
+[![make.fun](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+[![rank](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/Maden091/vertex-cover/rank.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/Maden091/vertex-cover/reward.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+
+Exact minimum vertex cover sizes for a batch of graphs: reads the batch
+from `/input/<id>.in`, writes one integer per graph to `/output/<id>.out`.
+Each component is solved as a maximum clique on the complement graph,
+with greedy colouring bounds.
+
+Run: `python3 main.py`
